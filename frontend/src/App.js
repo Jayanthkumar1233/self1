@@ -1,18 +1,7 @@
-import { useEffect, useState } from "react";
-
 function App() {
-  const [msg, setMsg] = useState("");
-
-  useEffect(() => {
-    fetch("/api/hello")
-      .then(res => res.json())
-      .then(data => setMsg(data.message));
-  }, []);
-
   return (
-    <div>
-      <h1>Frontend + Backend Connected</h1>
-      <p>{msg}</p>
+    <div style={{ textAlign: "center", marginTop: "50px" }}>
+      <h1>Hello Jayanth</h1>
     </div>
   );
 }
